@@ -1,0 +1,4 @@
+interface:
+  display_name: "RAG Data Intake"
+  short_description: "Audit raw files and prepare a clean RAG folder"
+  default_prompt: "Use $rag-data-intake. Let’s start by confirming the source, review scope and save location."
