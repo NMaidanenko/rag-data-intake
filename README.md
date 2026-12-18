@@ -23,3 +23,9 @@ The skill organizes qualified evidence into Marketing Plan, Media Plan, Buy Shee
 The included Python 3.10+ checker uses the standard library. It verifies package structure, audit decisions, source hashes and references. The agent performs data profiling and evidence review separately. Run `python -B tests/test_intake.py` from the repository root for a fictional test case.
 
 Keep client materials, credentials and generated repositories out of this public project.
+
+## Refresh an existing folder
+
+> $rag-data-intake I added files to our existing client folder. Audit the changes and refresh it.
+
+The skill compares file hashes against the previous private archive and routes first intake, additions and possible revisions automatically. It also flags moved, duplicate and missing items. Keep the archive outside the retrieval folder for future comparisons. A separate incoming folder works too. See [refresh guidance](skills/rag-data-intake/references/refresh.md). Run the routing tests with `python -B tests/test_refresh.py`.
